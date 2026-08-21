@@ -1,0 +1,22 @@
+.ipynb_checkpoints/
+
+__pycache__/
+*.pyc
+
+#virtual environment
+
+venv/
+.venv/
+env/
+
+
+#Ide settings
+
+.vscode/
+.idea/
+
+#build files
+
+build/
+dist/
+*.egg-ingo/
