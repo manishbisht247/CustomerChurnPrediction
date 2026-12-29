@@ -1,4 +1,4 @@
-.ipynb_checkpoints/
+Analysis/.ipynb_checkpoints/
 
 __pycache__/
 *.pyc
@@ -8,6 +8,7 @@ __pycache__/
 venv/
 .venv/
 env/
+churnenv/
 
 
 #Ide settings

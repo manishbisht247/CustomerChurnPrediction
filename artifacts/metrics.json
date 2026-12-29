@@ -1,0 +1,70 @@
+{
+  "selected_model": "xgboost",
+  "target_column": "churn",
+  "train_data": "dataset\\churn-bigml-80.csv",
+  "test_data": "dataset\\churn-bigml-20.csv",
+  "train_rows": 2666,
+  "test_rows": 667,
+  "train_churn_rate": 0.145536384096024,
+  "test_churn_rate": 0.1424287856071964,
+  "cv_folds": 5,
+  "cv_scoring": "roc_auc",
+  "cv_results": {
+    "xgboost": {
+      "mean_roc_auc": 0.9200392095533797,
+      "std_roc_auc": 0.012214919681232832,
+      "fold_roc_auc": [
+        0.9122244714349979,
+        0.9306504898610161,
+        0.910913647755753,
+        0.9078895463510849,
+        0.9385178923640463
+      ]
+    }
+  },
+  "holdout_metrics": {
+    "accuracy": 0.9640179910044977,
+    "precision": 0.9080459770114943,
+    "recall": 0.8315789473684211,
+    "f1": 0.8681318681318682,
+    "roc_auc": 0.9375966139124035,
+    "average_precision": 0.8999015038325765,
+    "confusion_matrix": [
+      [
+        564,
+        8
+      ],
+      [
+        16,
+        79
+      ]
+    ],
+    "classification_report": {
+      "no_churn": {
+        "precision": 0.9724137931034482,
+        "recall": 0.986013986013986,
+        "f1-score": 0.9791666666666666,
+        "support": 572.0
+      },
+      "churn": {
+        "precision": 0.9080459770114943,
+        "recall": 0.8315789473684211,
+        "f1-score": 0.8681318681318682,
+        "support": 95.0
+      },
+      "accuracy": 0.9640179910044977,
+      "macro avg": {
+        "precision": 0.9402298850574713,
+        "recall": 0.9087964666912036,
+        "f1-score": 0.9236492673992673,
+        "support": 667.0
+      },
+      "weighted avg": {
+        "precision": 0.9632459632252839,
+        "recall": 0.9640179910044977,
+        "f1-score": 0.9633521151512154,
+        "support": 667.0
+      }
+    }
+  }
+}

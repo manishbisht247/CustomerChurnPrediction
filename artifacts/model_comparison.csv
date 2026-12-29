@@ -1,0 +1,2 @@
+model,cv_roc_auc_mean,cv_roc_auc_std,selected
+xgboost,0.9200392095533797,0.012214919681232832,True
